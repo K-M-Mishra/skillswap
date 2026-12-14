@@ -2,8 +2,9 @@
 
 > **Teach one hour. Learn one hour. Keep every credit honest.**
 
-- **Live Deployed App**: https://k-m-mishra.github.io/skillswap/
-- **GitHub Repository**: https://github.com/K-M-Mishra/skillswap
+- **Live Deployed Website**: [https://k-m-mishra.github.io/skillswap/](https://k-m-mishra.github.io/skillswap/)
+- **GitHub Repository**: [https://github.com/K-M-Mishra/skillswap](https://github.com/K-M-Mishra/skillswap)
+- **Download Source Code (ZIP)**: [skillswap-main.zip](https://github.com/K-M-Mishra/skillswap/archive/refs/heads/main.zip)
 
 SkillSwap is a responsive peer-to-peer student skill exchange platform built with **React**, **Vite**, and browser **LocalStorage**. Students act as both learners and mentors using time credits instead of money—every new member starts with **10 credits**, spends credits when booking a session, and earns credits only after completing a teaching session.
 
